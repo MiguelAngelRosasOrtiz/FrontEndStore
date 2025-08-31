@@ -110,8 +110,13 @@ img{
 } 
 }
 .producto__precio{
-    font-size: 2.3""rem;
+    font-size: 2.3rem;
     color: var(--secundario);
+}
+@media (min-width: 768px) {
+    .producto__precio{
+        font-size: 3.2rem;
+    } 
 }
 .producto__nombre, .producto__precio{
     margin: 1rem 0;
@@ -146,4 +151,65 @@ img{
 .footer__texto{
     text-align: center;
     color: var(--secundario);
+}
+
+/* Nosotros */
+.nosotros{
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    background-color: var(--purpura);
+    color: var(--secundario);
+    
+}
+@media (min-width: 768px) {
+    .nosotros{
+        column-gap: 2rem;
+        grid-template-columns: repeat(2, 1fr);
+}    
+}
+.nosotros__contenido{
+    padding: 1rem;
+}
+.nosotros__contenido p{
+    color: var(--secundario);
+    letter-spacing: .1rem;
+}
+.nosotros__imagen{
+    grid-row: 1/2;
+    width: 100%;
+}
+@media (min-width: 768px) {
+    .nosotros__imagen{
+        grid-column: 2/3;
+    } 
+}
+
+/* section.comprar */
+.comprar{
+    background-color: var(--menta);
+}
+.bloques{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+}
+@media (min-width: 768px) {
+    .bloques{
+        grid-template-columns: repeat(4, 1fr);
+    } 
+}
+.bloque{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.bloque h3,p{
+    margin: 0;
+}
+.bloque img{
+    width: 100%;
+}
+.bloque__titulo{
+
 }
